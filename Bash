@@ -1,0 +1,10 @@
+feat: initial Next.js ecommerce setup
+
+- Next.js 15
+- Tailwind
+- shadcn/ui
+- Supabase
+- Prisma
+- Navbar
+- Footer
+- Hero
